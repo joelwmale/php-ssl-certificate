@@ -1,5 +1,10 @@
 # Easily retrieve the ssl certificate for any host
 
+> [!WARNING]
+> This package is no longer maintained. Use [spatie/ssl-certificate](https://github.com/spatie/ssl-certificate) instead.
+>
+> Existing versions can still be installed. `Certificate::forHost()` cannot read expired, self-signed or wrong-host certificates: it throws an exception.
+
 <a href="https://github.com/joelwmale/php-ssl-certificate/actions/workflows/tests.yml"><img src="https://github.com/joelwmale/php-ssl-certificate/actions/workflows/tests.yml/badge.svg" alt="Build Status"></a>
 <a href="https://packagist.org/packages/joelwmale/php-ssl-certificate"><img src="https://img.shields.io/packagist/dt/joelwmale/php-ssl-certificate" alt="Total Downloads"></a>
 <a href="https://packagist.org/packages/joelwmale/php-ssl-certificate"><img src="https://img.shields.io/packagist/v/joelwmale/php-ssl-certificate" alt="Latest Stable Version"></a>
