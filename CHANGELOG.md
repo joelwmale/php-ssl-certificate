@@ -5,6 +5,11 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [4.0.1] - 2027-01-01
+
+### Security
+- Updated `nesbot/carbon` and `laravel/pint` in the package's own development and CI, to clear published security advisories. The package's code has not changed. Your app has its own copy of Carbon: run `composer update nesbot/carbon` to update it
+
 ## [4.0.0] - 2026-02-13
 
 ### Changed
